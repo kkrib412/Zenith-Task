@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+db.sqlite3
+
+# IDE / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Log files
+logs
+*.log
+npm-debug.log*
+
+# Local node packages
+node_modules/
+
+# Local build / tests
+coverage/
+.nyc_output/
+dist/
+build/
+tmp/
